@@ -37,7 +37,7 @@ The data is imbalanced (about 84% stayed, 16% left), so F1-score was used to cho
 - `attrition_model.pkl`: saved Logistic Regression model, scaler and column list
 - `WA_Fn-UseC_-HR-Employee-Attrition.csv`: original dataset
 - `HR_Attrition_Cleaned_for_PowerBI.csv`: cleaned data with model predictions
-- `Employee_Attrition_Dashboard.pbix`: Power BI dashboard (open with Power BI Desktop)
+- `employee_attrition.pbix`: Power BI dashboard (open with Power BI Desktop)
 
 ## How to run
 ```
